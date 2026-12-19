@@ -7,8 +7,8 @@ Aquí voy reuniendo los apuntes, ejercicios y proyectos que he usado durante el 
 - [Bases de Datos](1-DAW/Bases-de-Datos/): cinco temas con licencia CC BY-NC 4.0, identificados con su autor.
 - [Lenguajes de Marcas](1-DAW/Lenguajes-de-Marcas/): ejercicios propios de HTML, CSS, XML, XSD y XSLT.
 - [Entornos de Desarrollo](1-DAW/Entornos-de-Desarrollo/): primer ejercicio propio en Java.
-- [Sistemas Informáticos](1-DAW/Sistemas-Informaticos/): diez entregas propias de las tres evaluaciones, con copias públicas revisadas.
-- [Sostenibilidad aplicada al sistema productivo](2-DAW/Sostenibilidad/): resúmenes propios de cinco unidades.
+- [Sistemas Informáticos](1-DAW/Sistemas-Informaticos/): diez entregas, apuntes e infografías propias de las tres evaluaciones, con copias públicas revisadas.
+- [Sostenibilidad aplicada al sistema productivo](2-DAW/Sostenibilidad/): cinco unidades con entregas, resúmenes para examen, esquemas e infografías de una página.
 - [Despliegue de Aplicaciones Web](2-DAW/Despliegue-de-Aplicaciones-Web/): comparativa propia de costes de dominio, hosting y nube (octubre de 2026).
 
 ## Asignaturas en revisión
