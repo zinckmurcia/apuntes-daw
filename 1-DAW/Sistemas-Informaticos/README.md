@@ -1,17 +1,26 @@
 # Sistemas Informáticos
 
-Aquí voy colocando los trabajos propios de la asignatura, separados por evaluación. Las entregas muestran lo que estudié en el curso 2025-2026; algunos datos sobre programas o requisitos de hardware pueden cambiar con el tiempo.
+Trabajos que hice durante el curso 2025-2026, ordenados por evaluación. Son entregas de clase: muestran el proceso que seguí y pueden contener errores o versiones de programas que ya han cambiado.
 
 ## Primera evaluación
 
-- [Comparativa de sistemas operativos y rutas de archivos](01-Evaluacion/comparativa-so-y-rutas.pdf): entrega propia sobre Windows, macOS, Ubuntu y rutas en Windows.
+- [SI01 · Montaje de equipos y simuladores](01-Evaluacion/si01-montaje.pdf).
+- [SI02 · Comparativa de sistemas operativos y rutas](01-Evaluacion/comparativa-so-y-rutas.pdf).
+- [SI03 · Comandos de red y Packet Tracer](01-Evaluacion/si03-comandos-red.pdf).
 
 ## Segunda evaluación
 
-Trabajamos redes, direccionamiento IP, subredes y administración de Linux. Estoy revisando las entregas antes de subirlas porque incluyen capturas de configuración.
+- [SI04 · Direccionamiento IP y subredes](02-Evaluacion/si04-subredes.pdf).
+- [SI05 · Instalación de Ubuntu y comandos básicos](02-Evaluacion/si05-ubuntu.pdf).
+- [SI06 · Administración de Linux, particiones y copias](02-Evaluacion/si06-linux-administracion.pdf).
 
 ## Tercera evaluación
 
-Trabajamos instalación y administración de Windows y redes. Revisaré las capturas de las tareas antes de publicar una copia.
+- [SI07 · Ubuntu Server, redes, SSH y Apache](03-Evaluacion/si07-ubuntu-server.pdf).
+- [SI08 · Instalación y configuración de Windows](03-Evaluacion/si08-windows-instalacion.pdf).
+- [SI09 · Usuarios, permisos y administración de Windows](03-Evaluacion/si09-windows-administracion.pdf).
+- [SI10 · Redes y servicios en Windows](03-Evaluacion/si10-redes-windows.pdf).
 
-Los simuladores, enunciados y materiales del profesor que venían en los ZIP no forman parte de esta carpeta.
+## Sobre estas copias públicas
+
+He retirado capturas que mostraban direcciones MAC, datos de una cuenta, hashes de contraseñas y una contraseña de prueba. Por eso algunos PDF tienen huecos con una nota donde estaba la captura. De SI03 también quité la página que reproducía preguntas y respuestas de un examen de Cisco. Se mantienen los trabajos y las explicaciones propias; los simuladores y los temarios ajenos de los ZIP no están incluidos.
