@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="concurso.xsl" type="text/xsl"?>
+<concurso>
+  <participante codigo="A01"><nombre>Ana</nombre><apellidos>Ejemplo Uno</apellidos><edad>25</edad><provincia>Murcia</provincia><puntos>28</puntos></participante>
+  <participante codigo="B02"><nombre>Luis</nombre><apellidos>Ejemplo Dos</apellidos><edad>41</edad><provincia>Murcia</provincia><puntos>23</puntos></participante>
+  <participante codigo="C03"><nombre>Eva</nombre><apellidos>Ejemplo Tres</apellidos><edad>33</edad><provincia>Albacete</provincia><puntos>25</puntos></participante>
+  <participante codigo="D04"><nombre>Raúl</nombre><apellidos>Ejemplo Cuatro</apellidos><edad>56</edad><provincia>Albacete</provincia><puntos>18</puntos></participante>
+  <participante codigo="E05"><nombre>Mar</nombre><apellidos>Ejemplo Cinco</apellidos><edad>38</edad><provincia>Murcia</provincia><puntos>21</puntos></participante>
+  <participante codigo="F06"><nombre>Sol</nombre><apellidos>Ejemplo Seis</apellidos><edad>19</edad><provincia>Alicante</provincia><puntos>14</puntos></participante>
+</concurso>

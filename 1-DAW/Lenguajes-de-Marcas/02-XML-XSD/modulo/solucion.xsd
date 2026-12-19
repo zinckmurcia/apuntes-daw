@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <!-- Tipos complejos-->
+
+  <!-- definicion del modulo-->
+  <xs:element name="modulo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="unidades"/>
+        <xs:element ref="prueba" minOccurs="0" maxOccurs="unbounded"/>
+      </xs:sequence>
+      
+      <xs:attribute name="id" type="xs:string" use="required"/>
+      <xs:attribute name="titulo" type="xs:string" use="required"/>
+    </xs:complexType>
+
+    <!-- definicion xkey-->
+    <xs:key name="pkunidad">
+      <xs:selector xpath="unidades/unidad"/>
+      <xs:field xpath="@id"/>
+    </xs:key>
+    <!-- definición keyref-->
+    <xs:keyref name="fkejercicio" refer="pkunidad">
+      <xs:selector xpath="prueba/parte/ejercicio"/>
+      <xs:field xpath="@unidad"/>
+    </xs:keyref>
+
+
+  </xs:element>
+
+  
+
+  <!-- definicion de las unidades-->
+<xs:element name="unidades">
+  <xs:complexType>
+    <xs:sequence>
+      <xs:element ref="unidad" minOccurs="1" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+</xs:element>
+
+<!--definicion de la unidad-->
+<xs:element name="unidad">
+  <xs:complexType>
+    <xs:sequence>
+      <xs:element ref="test" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+      <xs:attribute name="id" type="xs:string" use="required"/>
+      <xs:attribute name="nombre" type="xs:string" use="required"/>
+  </xs:complexType>
+</xs:element>
+
+<!-- definicion de test-->
+<xs:element name="test">
+  <xs:complexType mixed="true">
+    <xs:sequence>
+      <xs:element ref="opciones"/>
+    </xs:sequence>
+      <xs:attribute name="id" type="xs:string" use="required"/>
+      <xs:attribute name="orden" type="torden" use="required"/>
+  </xs:complexType>
+</xs:element>
+
+<!-- definicion de opciones-->
+<xs:element name="opciones">
+  <xs:complexType>
+    <xs:sequence>
+      <xs:element ref="opcion" minOccurs="1" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+</xs:element>
+
+<!-- definicion de opcion-->
+<xs:element name="opcion">
+  <xs:complexType>
+    <xs:attribute name="rotulo" type="trotulo" use="required"/>
+    <xs:attribute name="descripcion" type="tdescripcion" use="required"/>
+    <xs:attribute name="correcta" type="tcorrecta" use="optional"/>
+  </xs:complexType>
+</xs:element>
+
+<!-- definicion de prueba-->
+<xs:element name="prueba">
+  <xs:complexType>
+    <xs:sequence>
+      <xs:element ref="parte" minOccurs="1" maxOccurs="unbounded"/>
+    </xs:sequence>
+    <xs:attribute name="id" type="xs:string" use="required"/>
+    <xs:attribute name="titulo" type="xs:string" use="required"/>
+    <xs:attribute name="fecha" type="xs:date" use="required"/>
+    </xs:complexType>
+</xs:element>
+
+<!-- definicion de parte-->
+<xs:element name="parte">
+  <xs:complexType>
+    <xs:sequence>
+      <xs:element ref="ejercicio" minOccurs="1" maxOccurs="unbounded"/>
+    </xs:sequence>
+    <xs:attribute name="id" type="xs:string" use="required"/>
+    <xs:attribute name="titulo" type="xs:string" use="required"/>
+    <xs:attribute name="tarea" type="xs:anyURI" use="optional"/>
+    <xs:attribute name="puntos_totales" type="tpuntos" use="required"/>
+  </xs:complexType>
+</xs:element>
+
+<!-- definicion de ejercicio-->
+
+<xs:element name="ejercicio">
+  <xs:complexType>
+    <xs:sequence>
+      <xs:element name="enunciado" type="xs:string"/>
+      <xs:element ref="items" minOccurs="0" maxOccurs="unbounded"/>
+      <xs:element ref="anexos" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+    <xs:attribute name="id" type="xs:string" use="required"/>
+    <xs:attribute name="puntos" type="tpuntos" use="required"/>
+    <xs:attribute name="unidad" type="xs:string" use="required"/>
+  </xs:complexType>
+</xs:element>
+
+<!-- definicion de items-->
+<xs:element name="items">
+  <xs:complexType>
+    <xs:sequence>
+      <xs:element ref="item" minOccurs="1" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+</xs:element>
+
+<!-- definicion de item-->
+<xs:element name="item">
+  <xs:complexType>
+    <xs:attribute name="descripcion" type="tdescripcion" use="required"/>
+    <xs:attribute name="peso" type="tpeso" use="optional"/>
+  </xs:complexType>
+</xs:element>
+
+<!-- definicion de anexos-->
+<xs:element name="anexos">
+  <xs:complexType>
+    <xs:sequence>
+      <xs:element ref="anexo" minOccurs="1" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+</xs:element>
+
+<!-- definicion de anexo-->
+<xs:element name="anexo">
+  <xs:complexType>
+    <xs:attribute name="src" type="xs:string" use="required"/>
+  </xs:complexType>
+</xs:element>
+
+<!-- Tipos simples-->
+<!-- definicion del tipo rotulo-->
+<xs:simpleType name="trotulo">
+  <xs:restriction base="xs:string">
+    <xs:enumeration value="a"/>
+    <xs:enumeration value="b"/>
+    <xs:enumeration value="c"/>
+    <xs:enumeration value="d"/>
+    <xs:enumeration value="e"/>
+    <xs:enumeration value="f"/>
+  </xs:restriction>
+</xs:simpleType>
+
+<!-- restriccion de orden del test-->
+<xs:simpleType name="torden">
+  <xs:restriction base="xs:positiveInteger">
+    <xs:maxInclusive value="999"/>
+  </xs:restriction>
+</xs:simpleType>
+
+<!-- definición del tipo correcta-->
+<xs:simpleType name="tcorrecta">
+  <xs:restriction base="xs:string">
+    <xs:enumeration value="true"/>
+  </xs:restriction>
+</xs:simpleType>
+
+<!-- restriccion de descripción-->
+<xs:simpleType name="tdescripcion">
+  <xs:restriction base="xs:string">
+    <xs:maxLength value="200"></xs:maxLength>
+  </xs:restriction>
+</xs:simpleType>
+
+<!-- restriccion de puntos-->
+<xs:simpleType name="tpuntos">
+  <xs:restriction base="xs:decimal">
+    <xs:pattern value="\d{1,2}(\.\d{1,3})?"/>
+  </xs:restriction>
+</xs:simpleType>
+
+<!-- restriccion del peso-->
+<xs:simpleType name="tpeso">
+  <xs:restriction base="xs:unsignedByte">
+    <xs:maxInclusive value="100"/>
+  </xs:restriction>
+</xs:simpleType>
+
+
+
+</xs:schema>

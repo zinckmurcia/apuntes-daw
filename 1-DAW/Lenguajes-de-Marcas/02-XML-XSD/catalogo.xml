@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Diego Alfonso Rodriguez Aguilera-->
+
+<!--Catalogo de ofertas para hacer intercambio de datos -->
+<catalogo>
+  <!--Almacenes-->
+  <almacenes>
+    <almacen id="A1">
+      <nombre>Almacen Central</nombre>
+      <localidad>Murcia</localidad>
+    </almacen>
+    <almacen id="A2">
+      <nombre>Almacen Norte</nombre>
+      <localidad>Albacete</localidad>
+    </almacen>
+  </almacenes>
+
+  <!--Categorías y productos-->
+  <categorias>
+    <categoria id="C1">
+      <nombre>Componentes</nombre>
+      <producto id="LEDRGB10MA">
+        <nombre>Led RGB consumo 10mA</nombre>
+        <precio unidad="eur">0.40</precio>
+        <stock>500</stock>
+        <!--Pedido mínimo es 1 unidad-->
+        <pedidoMinimo>1</pedidoMinimo>
+        <almacenRef>A1</almacenRef>
+       <!--Ofertas precios por compra-->
+        <preciosEspeciales>
+          <rango min="10" max="99">
+            <precio unidad="EUR">0.35</precio>
+          </rango>
+          <rango min="100"></rango>
+        </preciosEspeciales>
+      </producto>
+
+      <producto id="RES220">
+        <nombre>Resistencia 220 Ohm</nombre>
+        <precio unidad="EUR"> 0.05</precio>
+        <stock>2000</stock>
+        <pedidoMinimo>10</pedidoMinimo>
+        <almacenRef>A2</almacenRef>
+        <preciosEspeciales>
+          <rango min="20" max="99">
+            <precio unidad="EUR">0.04</precio>
+          </rango>
+          <rango min="100">
+            <precio unidad="EUR">0.03</precio>
+          </rango>
+        </preciosEspeciales>
+      </producto>
+    </categoria>
+
+    <categoria id="C2">
+      <nombre>Herramientas</nombre>
+      <producto id="SOLDADOR60W">
+        <nombre>Soldador 60w</nombre>
+        <precio unidad="EUR">18.90</precio>
+        <stock>40</stock>
+        <pedidoMinimo>1</pedidoMinimo>
+        <almacenRef>A1</almacenRef>
+      </producto>
+    </categoria>
+
+      <categoria id="C3">
+        <nombre>Manuales</nombre>
+        <producto id="MANUALXML">
+          <nombre>Manual de XML</nombre>
+          <precio unidad="EUR">12.99</precio>
+          <stock>50</stock>
+          <almacenRef>A2</almacenRef>
+        </producto>
+      </categoria>
+  </categorias>
+
+  <!-- KITS Creación de kits sin duplicidad de datos-->
+  <kits>
+    <kit id="KITLED12V">
+      <nombre>Kit iluminacion LED 12V</nombre>
+      <linea productoRef="LEDRGB10MA" cantidad="4"/>
+      <linea productoRef="RES220" cantidad="4"/>
+    </kit>
+  </kits>
+
+</catalogo>

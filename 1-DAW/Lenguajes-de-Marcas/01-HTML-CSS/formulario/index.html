@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulario de Registro</title>
+  </head>
+  <style>
+    body {
+      /*Estilo de la base del cuerpo*/
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      padding: 20px;
+      background: #f3f7ff;
+    }
+
+    .contenedor {
+      /* Caja del formulario*/
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 20px;
+      border: 1px solid #d8e2f1;
+      border-radius: 12px;
+      background: linear-gradient(to right, #a1befc, #7fa7fd);
+      box-shadow: 0 10px 24px rgba(33, 37, 41, 0.12);
+    }
+
+    fieldset {
+      /* Para agrupar los campos*/
+      position: relative;
+      border: 1px solid #d8e2f1;
+      border-radius: 12px;
+      padding: 16px;
+      background: linear-gradient(to right, #a1befc, #7fa7fd);
+    }
+
+    legend {
+      /* Título del formulario*/
+      font-weight: 700;
+      font-size: 18px;
+      color: #2b3a55;
+      text-align: left;
+      width: 100%;
+      margin-bottom: 10px;
+      padding: 4px;
+    }
+
+    input:not([type="radio"]):not([type="checkbox"]) {
+      /*Campos de texto excepto el checkbox y el radio*/
+      width: 95%;
+      height: 40px;
+      padding: 10px 20px;
+      margin: 6px 0 12px 0;
+      border: 1px solid #c9d6ea;
+      border-radius: 8px;
+      background: #fcf7db;
+      box-sizing: border-box;
+      outline: none;
+      transition: border-color 0.15s, box-shadow 0.15s, background 0.15s;
+    }
+    input[type="color"] {
+      /* configuración del campo color */
+      padding: 0 2px;
+      cursor: pointer;
+      background: #fff;
+    }
+
+    input:not([type="radio"]):not([type="checkbox"]):focus {
+      /* Efecto al hacer el :focus si es válido*/
+      border-color: #48ff00;
+      box-shadow: 0 0 0 1px #48ff00;
+      background: #fff;
+    }
+
+    input:not([type="radio"]):not([type="checkbox"]):invalid:focus {
+      /* Efecto al hacer el :invalid:focus cuando el campo es inválido o incompleto*/
+      border-color: #ff4d4d;
+      box-shadow: 0 0 0 1px #ff4d4d;
+    }
+    /* Para poner cajas en concreto con fondo blanco*/
+    tr:nth-child(1) td:nth-child(2) input,
+    tr:nth-child(3) td:nth-child(2) input,
+    tr:nth-child(5) td:nth-child(1) input {
+      background: #fff;
+    }
+
+    ::placeholder {
+      /*Configuración de los placeholder dentro de los inputs*/
+      color: #9aa7b8;
+      opacity: 1;
+    }
+
+    label {
+      /* Etiquetas de texto */
+      font-size: 13px;
+      font-weight: bold;
+      color: #344053;
+      letter-spacing: -0.2px;
+    }
+
+    table {
+      /* Estructura de la tabla */
+      width: 100%;
+      table-layout: fixed;
+      border-collapse: separate;
+      border-spacing: 14px 12px;
+    }
+
+    /* Configuración del gruporadio */
+    .gruporadio label {
+      font-weight: 500; /* Para que la etiqueta del radio se vea mas fina*/
+    }
+
+    .gruporadio input {
+      margin-right: 6px; /* Para separar el círculo del texto */
+    }
+
+    .checkbox-acepto {
+      /* Configuración del checkbox */
+      margin-top: 6px;
+      text-align: center;
+      vertical-align: middle;
+    }
+
+    .btn {
+      /* Configuración del Botón de envío  */
+      background: #1677ff;
+      color: #fff;
+      border: 0;
+      padding: 12px 50px;
+      border-radius: 10px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #0f67e6; /* Se modifica el color al pasar el ratón por encima */
+    }
+
+    .btn:active {
+      /* Para hacer el efecto de que pulso el boton */
+      transform: translatey(1px);
+    }
+  </style>
+  <body>
+    <div class="contenedor">
+      <!-- Contenedor del formulario-->
+      <form>
+        <!-- Inicio del formulario-->
+        <fieldset>
+          <!--Agrupamiento de los campos -->
+          <legend>Registro de Usuario</legend>
+          <!---Titulo del formulario--->
+          <table>
+            <!---estructura de la tabla --->
+            <tr>
+              <!--Fila 1-->
+              <td>
+                <label for="nombre">Nombre completo:</label><br />
+                <input
+                  type="text"
+                  id="nombre"
+                  name="fnombre"
+                  required
+                  placeholder="Ingresa tu nombre"
+                />
+              </td>
+              <td>
+                <label for="apellidos">Apellidos:</label><br />
+                <input
+                  type="text"
+                  id="apellidos"
+                  name="apellidos"
+                  placeholder="Ingresa tus apellidos"
+                />
+              </td>
+            </tr>
+            <tr>
+              <!--Fila 2-->
+              <td>
+                <label for="correo">Correo electrónico:</label><br />
+                <input
+                  type="email"
+                  id="correo"
+                  name="correo"
+                  pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+                  placeholder="tu@ejemplo.com"
+                  required
+                />
+              </td>
+              <td>
+                <label for="clave">Contraseña:</label><br />
+                <input
+                  type="password"
+                  id="clave"
+                  name="clave"
+                  pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
+                  minlength="8"
+                  maxlength="20"
+                  title="La contraseña debe tener entre 8 y 20 caracteres, incluyendo una mayúscula, una minúscula y un número."
+                  required
+                  placeholder="Ingresa tu contraseña"
+                />
+              </td>
+            </tr>
+            <tr>
+              <!--Fila 3-->
+              <td>
+                <label for="fnac">Fecha de Nacimiento:</label><br />
+                <input type="date" id="fnac" name="fnac" required />
+              </td>
+              <td>
+                <label for="telefono">Teléfono:</label><br />
+                <input
+                  type="tel"
+                  id="telefono"
+                  name="telefono"
+                  pattern="^[0-9]{9}$"
+                  title="Introduce un número de teléfono válido de 9 dígitos."
+                  required
+                  placeholder="123456789"
+                />
+              </td>
+            </tr>
+            <tr>
+              <!--Fila 4-->
+              <td>
+                <label for="web">Página web:</label><br />
+                <input
+                  type="url"
+                  id="web"
+                  name="web"
+                  pattern="https?://.+"
+                  title="Introduce una URL válida (ejemplo: https://www.ejemplo.com)"
+                  required
+                  placeholder="https://www.ejemplo.com"
+                />
+              </td>
+              <td>
+                <label for="color">Color favorito:</label><br />
+                <input
+                  type="color"
+                  id="color"
+                  name="color"
+                  value="#FF0F00"
+                  required
+                />
+              </td>
+            </tr>
+            <tr>
+              <!--Fila 5-->
+              <td>
+                <label for="edad">Edad:</label><br />
+                <input
+                  type="number"
+                  id="edad"
+                  name="edad"
+                  min="1"
+                  max="100"
+                  required
+                  placeholder="18"
+                />
+              </td>
+              <td>
+                <label>Género:</label><br />
+                <div class="gruporadio">
+                  <label
+                    ><input type="radio" name="genero" value="Masculino" />
+                    Masculino</label
+                  ><br />
+                  <label
+                    ><input type="radio" name="genero" value="Femenino" />
+                    Femenino</label
+                  ><br />
+                  <label
+                    ><input type="radio" name="genero" value="Otro" />
+                    Otro</label
+                  ><br />
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <!--Fila 6-->
+              <td>
+                <label
+                  ><input type="checkbox" name="termino" required /> Acepto los
+                  términos y condiciones</label
+                >
+              </td>
+            </tr>
+            <tr>
+              <!--Fila 7-->
+              <td>
+                <button type="button" class="btn">Formulario de prueba</button>
+              </td>
+            </tr>
+          </table>
+        </fieldset>
+      </form>
+    </div>
+  </body>
+</html>

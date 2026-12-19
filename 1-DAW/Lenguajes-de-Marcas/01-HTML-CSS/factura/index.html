@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Factura</title>
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+  <body>
+    <table>
+      <!-- Tabla principal -->
+      <tr>
+        <th id="cabecera" colspan="5">Factura #00123 - TechSolutions S.A.</th>
+      </tr>
+      <tr>
+        <!-- Fila de información del cliente y fecha -->
+        <td id="cliente" colspan="3">
+          Cliente: Nombre Apellido <br />
+          Dirección: Calle Ficticia
+        </td>
+        <td id="fecha" colspan="2">
+          Fecha: 20/09/2025 <br />
+          Plazo: 30 días
+        </td>
+      </tr>
+      <!-- Fila de encabezados de columnas -->
+      <tr id="encabezado">
+        <th scope="col">Producto</th>
+        <th scope="col">Descripción</th>
+        <th scope="col">Cantidad</th>
+        <th scope="col">Precio Unitario</th>
+        <th scope="col">Subtotal</th>
+      </tr>
+      <tbody id="productos">
+        <!-- Cuerpo de la tabla con productos -->
+        <tr>
+          <!-- Fila de producto 1 -->
+          <td>Laptop Pro</td>
+          <td>
+            <ol class="ol-distinto">
+              <li class="resaltado">Procesador i7</li>
+              <li>16GB RAM</li>
+              <li class="resaltado">SSD 512GB</li>
+            </ol>
+          </td>
+          <td class="col-c">2</td>
+          <td class="col-pu">800€<span class="iva"> (IVA 21%)</span></td>
+          <td class="col-sub">
+            1600€<span class="calculado">(calculado)</span>
+          </td>
+        </tr>
+        <tr>
+          <!-- Fila de producto 2 -->
+          <td>Monitor 4K</td>
+          <td>
+            <ol class="ol-distinto">
+              <li class="resaltado">Alta Resolución</li>
+              <li>27 pulgadas</li>
+              <li class="resaltado">Panel IPS</li>
+            </ol>
+          </td>
+          <td class="col-c">1</td>
+          <td class="col-pu">300€<span class="iva"> (IVA 21%)</span></td>
+          <td class="col-sub">
+            300€<span class="calculado">(calculado)</span>
+          </td>
+        </tr>
+        <tr>
+          <!-- Fila de producto 3 -->
+          <td>Teclado Mecánico</td>
+          <td>Teclado inalámbrico con retroiluminación RGB</td>
+          <td class="col-c">3</td>
+          <td class="col-pu">100€<span class="iva"> (IVA 21%)</span></td>
+          <td class="col-sub">
+            300€<span class="calculado">(calculado)</span>
+          </td>
+        </tr>
+      </tbody>
+      <tr>
+        <!-- Fila de totales y condiciones -->
+        <td colspan="3" class="condiciones">
+          <ul>
+            <li>IVA al 21%</li>
+            <li>Pago por transferencia</li>
+            <li>No incluye envío</li>
+          </ul>
+        </td>
+        <td colspan="2" class="totales">
+          <!-- Fila de totales -->
+          <table class="tabla-totales">
+            <!-- Tabla interna para totales -->
+            <tr>
+              <td>Subtotal</td>
+              <td style="text-align: center">2200€</td>
+            </tr>
+            <tr>
+              <td>IVA (21%)</td>
+              <td>462€</td>
+            </tr>
+            <tr class="total">
+              <td>Total</td>
+              <td>2662€</td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

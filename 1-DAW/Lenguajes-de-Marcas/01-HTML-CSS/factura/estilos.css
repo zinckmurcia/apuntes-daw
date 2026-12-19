@@ -1,0 +1,219 @@
+/* === Variables de color principales === */
+:root {
+  --verde-oscuro: #037332; /* cabecera principal */
+  --verde-encab: #3a8b3a; /* fila del encabezado */
+  --verde-claro: #eaf4d3; /* zona cliente/fecha */
+  --cebra-1: #eef9ea; /* filas impares (verde claro) */
+  --cebra-2: #f9fcff; /* filas pares (azulado) */
+  --borde: #bfcfc8; /* color de bordes suaves */
+}
+
+body {
+  /*Estilo de toda la página */
+  font-family: Arial, Tahoma, sans-serif;
+  font-size: 13px;
+  color: #333;
+  background-color: #fff;
+  display: flex;
+  justify-content: center; /* centra la factura */
+  padding: 20px 80px;
+}
+
+table {
+  /*Estilo de la tabla principal*/
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #ddd;
+  background-color: #fafafa;
+}
+
+th,
+td {
+  /*Estilo de las celdas*/
+  border: 1px solid var(--borde);
+  padding: 8px 10px;
+}
+
+#cabecera {
+  /*Estilo de la fila de cabecera */
+  font-weight: bold;
+  font-size: 16px;
+  background-color: var(--verde-oscuro);
+  color: #fff;
+  padding: 8px;
+  text-align: center;
+}
+
+#cabecera::before {
+  /* Añade el icono de libreta 📋 */
+  content: "📋";
+  margin-right: 6px;
+  position: relative;
+  top: 1px;
+}
+
+#cliente,
+#fecha {
+  /*Cliente y fecha*/
+  background: var(--verde-claro);
+  font-size: 12px;
+  padding: 8px 10px;
+  vertical-align: top;
+}
+#cliente {
+  text-align: left;
+}
+#fecha {
+  text-align: right;
+}
+
+#encabezado {
+  /* fila del encabezado de la tabla */
+  background-color: var(--verde-encab);
+  color: #fff;
+  font-weight: bold;
+  text-align: left;
+}
+
+#encabezado th::before {
+  /* 📋 en todos los th del encabezado */
+  content: "📋";
+  margin-right: 6px;
+  position: relative;
+  top: 1px;
+}
+
+#productos td:first-child::before {
+  /* icono antes del nombre del producto */
+  content: "📦";
+  font-size: 14px;
+  line-height: 1;
+  transform: translateY(1px);
+}
+
+#productos tr:nth-child(odd) {
+  /* Alternancia de color (efecto cebra) */
+  background-color: var(--cebra-1);
+}
+#productos tr:nth-child(even) {
+  background-color: var(--cebra-2);
+}
+
+.totales {
+  /*Totales y condiciones*/
+  padding: 0;
+  vertical-align: top;
+}
+
+.tabla-totales {
+  /* Mini tabla con los totales */
+  width: 100%;
+  border: 1px solid var(--borde);
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.tabla-totales td {
+  /* Celdas dentro de la tabla de totales */
+  text-align: right;
+  padding: 6px 8px;
+  border: 1px solid var(--borde);
+}
+
+.tabla-totales .total {
+  /* Última fila del total */
+  font-weight: bold;
+  background-color: #f5f5f5;
+  color: #c0392b;
+  font-size: 13px;
+}
+
+.condiciones {
+  /* Condiciones */
+  vertical-align: top;
+  padding-left: 10px;
+  padding-right: 20px;
+  font-size: 12px;
+}
+
+.condiciones ul {
+  /* Lista de condiciones */
+  list-style-type: disc;
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+li.resaltado {
+  background: #fff8b3;
+  padding: 2px 6px;
+  margin-bottom: 3px;
+  border-radius: 3px;
+}
+
+/* Notas pequeñas junto a precios */
+.iva {
+  font-size: 12px;
+  color: green;
+  margin-left: 6px;
+  font-style: italic;
+}
+
+.calculado {
+  font-size: 12px;
+  font-weight: bold;
+  color: #777;
+  margin-left: 6px;
+}
+
+/* Lista con iconos y número central */
+.ol-distinto {
+  margin: 0;
+  padding-left: 0;
+}
+
+.ol-distinto li {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 6px;
+  padding: 2px 6px;
+  margin-bottom: 3px;
+}
+
+/* ✓ en todas las líneas */
+.ol-distinto li::after {
+  content: "✔";
+  color: green;
+  font-weight: 700;
+  margin-left: 6px;
+}
+
+/* 💻 delante por defecto */
+.ol-distinto li::before {
+  content: "💻";
+  margin-right: 6px;
+  line-height: 1;
+}
+
+/* En la segunda línea sustituyo el icono por el número “2.” */
+.ol-distinto li:nth-child(2)::before {
+  content: "2.";
+  color: #333;
+  font-weight: 600;
+  margin-right: 6px;
+}
+
+.col-c,
+.col-pu {
+  text-align: center;
+  vertical-align: top;
+}
+
+.col-sub {
+  text-align: right;
+  font-weight: 500;
+  vertical-align: top;
+}

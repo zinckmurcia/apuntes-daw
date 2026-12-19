@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Factura simple</title>
+  </head>
+  <body>
+    <table border="1">
+      <!-- Tabla principal con bordes -->
+      <tr>
+        <!-- Fila del encabezado -->
+        <th colspan="5" align="center">Factura #00123 - TechSolutions S.A.</th>
+      </tr>
+
+      <tr>
+        <!-- Fila de información del cliente y fecha -->
+        <td colspan="3">
+          Cliente: Nombre Apellido<br />
+          Dirección: Calle Ficticia 123
+        </td>
+        <td colspan="2" align="right">
+          Fecha: 20/09/2025<br />
+          Plazo: 30 días
+        </td>
+      </tr>
+
+      <tr>
+        <!-- Fila de encabezados de columnas -->
+        <th>Producto</th>
+        <th>Descripción</th>
+        <th>Cantidad</th>
+        <th>Precio Unitario</th>
+        <th>Subtotal</th>
+      </tr>
+
+      <tr>
+        <!-- Fila de producto 1 -->
+        <td>Laptop Pro</td>
+        <td>
+          <ol>
+            <li>Procesador i7</li>
+            <li>16GB RAM</li>
+            <li>SSD 512GB</li>
+          </ol>
+        </td>
+        <td align="center">2</td>
+        <td align="right">800€</td>
+        <td align="right">1600€</td>
+      </tr>
+
+      <tr>
+        <!-- Fila de producto 2 -->
+        <td>Monitor 4K</td>
+        <td>
+          <ul>
+            <li>Alta resolución</li>
+            <li>27 pulgadas</li>
+            <li>Panel IPS</li>
+          </ul>
+        </td>
+        <td align="center">1</td>
+        <td align="right">300€</td>
+        <td align="right">300€</td>
+      </tr>
+
+      <tr>
+        <!-- Fila de producto 3 -->
+        <td>Teclado Mecánico</td>
+        <td>Teclado inalámbrico con retroiluminación RGB</td>
+        <td align="center">3</td>
+        <td align="right">100€</td>
+        <td align="right">300€</td>
+      </tr>
+
+      <tr>
+        <!-- Fila de condiciones -->
+        <td colspan="3">
+          <ul>
+            <li>IVA al 21%</li>
+            <li>Pago por transferencia</li>
+            <li>No incluye envío</li>
+          </ul>
+        </td>
+        <td colspan="2">
+          <!-- Fila de totales -->
+          <table border="1" width="100%">
+            <tr>
+              <td>Subtotal</td>
+              <td align="right">2200€</td>
+            </tr>
+            <tr>
+              <td>IVA (21%)</td>
+              <td align="right">462€</td>
+            </tr>
+            <tr>
+              <td><b>Total</b></td>
+              <td align="right"><b>2662€</b></td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

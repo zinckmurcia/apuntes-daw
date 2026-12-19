@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modulo id="LM" titulo="Lenguajes de Marcas" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="solucion.xsd">
+  <unidades>
+    <unidad id="UT1" nombre="XML">
+      <test id="T1" orden="1">¿Para qué se usa XML?
+        <opciones>
+          <opcion rotulo="a" descripcion="Para estructurar datos" correcta="true"/>
+          <opcion rotulo="b" descripcion="Solo para dar estilo"/>
+        </opciones>
+      </test>
+    </unidad>
+  </unidades>
+  <prueba id="P1" titulo="Ejemplo" fecha="2026-01-01">
+    <parte id="P1A" titulo="Parte práctica" puntos_totales="10.0">
+      <ejercicio id="E1" puntos="10.0" unidad="UT1">
+        <enunciado>Crear un documento XML válido.</enunciado>
+      </ejercicio>
+    </parte>
+  </prueba>
+</modulo>

@@ -2,9 +2,12 @@
 
 Aquí voy reuniendo los apuntes, ejercicios y proyectos que he usado durante el Grado Superior de Desarrollo de Aplicaciones Web. Los estoy ordenando por asignatura para encontrarlos sin tener que abrir carpetas al azar.
 
-## Asignaturas
+## Material disponible
 
-- **Bases de Datos**: modelos entidad-relación, normalización, SQL y bases de datos no relacionales.
+- [Bases de Datos](1-DAW/Bases-de-Datos/): cinco temas con licencia CC BY-NC 4.0, identificados con su autor.
+- [Lenguajes de Marcas](1-DAW/Lenguajes-de-Marcas/): ejercicios propios de HTML, CSS, XML, XSD y XSLT.
+
+## Asignaturas en revisión
 - **Entornos de Desarrollo**: herramientas, Git, pruebas y proyectos de Java.
 - **Digitalización**: IT y OT, nube e inteligencia artificial.
 - **Inglés**: material de estudio y actividades.
