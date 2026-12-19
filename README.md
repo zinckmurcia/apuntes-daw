@@ -7,6 +7,7 @@ Aquí voy reuniendo los apuntes, ejercicios y proyectos que he usado durante el 
 - [Bases de Datos](1-DAW/Bases-de-Datos/): cinco temas con licencia CC BY-NC 4.0, identificados con su autor.
 - [Lenguajes de Marcas](1-DAW/Lenguajes-de-Marcas/): ejercicios propios de HTML, CSS, XML, XSD y XSLT.
 - [Sistemas Informáticos](1-DAW/Sistemas-Informaticos/): trabajos de clase sobre sistemas operativos y redes.
+- [Sostenibilidad aplicada al sistema productivo](2-DAW/Sostenibilidad/): resúmenes propios de cinco unidades.
 
 ## Asignaturas en revisión
 - **Entornos de Desarrollo**: herramientas, Git, pruebas y proyectos de Java.
