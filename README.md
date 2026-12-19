@@ -6,19 +6,19 @@ Aquí voy reuniendo los apuntes, ejercicios y proyectos que he usado durante el 
 
 - [Bases de Datos](1-DAW/Bases-de-Datos/): cinco temas con licencia CC BY-NC 4.0, identificados con su autor.
 - [Lenguajes de Marcas](1-DAW/Lenguajes-de-Marcas/): ejercicios propios de HTML, CSS, XML, XSD y XSLT.
-- [Entornos de Desarrollo](1-DAW/Entornos-de-Desarrollo/): primer ejercicio propio en Java.
-- [Programación](1-DAW/Programacion/): código fuente propio de ejercicios en Java.
+- [Entornos de Desarrollo](1-DAW/Entornos-de-Desarrollo/): ejercicios propios en Java.
+- [Programación](1-DAW/Programacion/): 130 archivos fuente propios de ejercicios en Java.
 - [Digitalización](1-DAW/Digitalizacion/): repaso breve y referencia al temario oficial.
 - [Inglés](1-DAW/Ingles/): textos propios; sin grabaciones ni vídeo personal.
 - [IPE I](1-DAW/IPE-I/): trabajos propios revisados de mercado laboral e iniciativa.
 - [Sistemas Informáticos](1-DAW/Sistemas-Informaticos/): diez entregas, apuntes e infografías propias de las tres evaluaciones, con copias públicas revisadas.
 - [Sostenibilidad aplicada al sistema productivo](2-DAW/Sostenibilidad/): cinco unidades con entregas, resúmenes para examen, esquemas e infografías de una página.
-- [IPE II](2-DAW/IPE-II/): resúmenes para examen de RA3 a RA5 y test de repaso.
-- [Desarrollo Web en Entorno Cliente](2-DAW/Desarrollo-Web-Cliente/): ejercicios propios de JavaScript.
+- [IPE II](2-DAW/IPE-II/): trabajos, resúmenes para examen de RA3 a RA5 y test de repaso.
+- [Desarrollo Web en Entorno Cliente](2-DAW/Desarrollo-Web-Cliente/): ejercicios propios de JavaScript y HTML.
 - [Desarrollo Web en Entorno Servidor](2-DAW/Desarrollo-Web-Servidor/): tarea propia de la unidad 1.
 - [Diseño de Interfaces Web](2-DAW/Diseno-Interfaces-Web/): guía propia de la práctica de Figma.
 - [Proyecto Intermodular](2-DAW/Proyecto-Intermodular/): presentación de Murciatur.
-- [Fundamentos de IA](2-DAW/Fundamentos-IA/): guía de examen y apuntes propios de IA generativa.
+- [Fundamentos de IA](2-DAW/Fundamentos-IA/): trabajo RA1, guía de examen y apuntes propios de IA generativa.
 - [Despliegue de Aplicaciones Web](2-DAW/Despliegue-de-Aplicaciones-Web/): comparativa propia de costes de dominio, hosting y nube (octubre de 2026).
 
 ## Estado de la revisión
