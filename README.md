@@ -1,2 +1,21 @@
-# apuntes-daw
-Apuntes y ejercicios de Desarrollo de Aplicaciones Web organizados por asignatura.
+# Apuntes de DAW
+
+Aquí voy reuniendo los apuntes, ejercicios y proyectos que he usado durante el Grado Superior de Desarrollo de Aplicaciones Web. Los estoy ordenando por asignatura para encontrarlos sin tener que abrir carpetas al azar.
+
+## Asignaturas
+
+- **Bases de Datos**: modelos entidad-relación, normalización, SQL y bases de datos no relacionales.
+- **Entornos de Desarrollo**: herramientas, Git, pruebas y proyectos de Java.
+- **Digitalización**: IT y OT, nube e inteligencia artificial.
+- **Inglés**: material de estudio y actividades.
+- **Itinerario Personal para la Empleabilidad**: actividades y recursos de empleo.
+
+Iré añadiendo el contenido revisado de cada asignatura poco a poco.
+
+## Autoría y fuentes
+
+Mis ejercicios aparecerán identificados como trabajos propios. En los materiales de otras personas indicaré autor y licencia cuando permitan compartirlos. Cuando no conste ese permiso, enlazaré la publicación original en lugar de subir una copia.
+
+## Sobre mí
+
+Soy Diego Rodríguez Aguilera, estudiante de DAW en Murcia. Puedes ver [mi web personal](https://zinckmurcia.github.io/) y [mi perfil de GitHub](https://github.com/zinckmurcia).
