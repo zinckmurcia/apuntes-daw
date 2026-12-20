@@ -11,8 +11,9 @@ Estas son las páginas de mi archivo [Diseño Web Figma](https://www.figma.com/d
 - [Diseño de la web: estructura de la página principal](https://www.figma.com/design/D8ncasyyJAUPQGbFzjPcPp/Dise%C3%B1o-Web-Figma?node-id=0-1)
 - [Guía de estilos: títulos y tipografía](https://www.figma.com/design/D8ncasyyJAUPQGbFzjPcPp/Dise%C3%B1o-Web-Figma?node-id=1-41)
 - [Componentes: botones y logotipo](https://www.figma.com/design/D8ncasyyJAUPQGbFzjPcPp/Dise%C3%B1o-Web-Figma?node-id=26-75)
+- [Java · Guía de estudio](https://www.figma.com/design/D8ncasyyJAUPQGbFzjPcPp/Dise%C3%B1o-Web-Figma?node-id=34-11)
 
-La página «Typography» aún no tiene contenido. La otra página del archivo, «Java · Guía de estudio», trata un tema distinto y no la incluyo en esta asignatura. Los enlaces no cambian los permisos de acceso del archivo en Figma.
+La página «Typography» aún no tiene contenido, por eso no aparece como enlace. Los enlaces no cambian los permisos de acceso del archivo en Figma.
 
 ## Material que tengo en el ZIP
 
