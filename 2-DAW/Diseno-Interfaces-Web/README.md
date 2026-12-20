@@ -4,6 +4,16 @@ Aquí está [mi manual paso a paso para la práctica de Figma](diw-manual-figma.
 
 También he preparado un [mapa de estudio propio](mapa-de-estudio.md) para localizar los temas de diseño visual y accesibilidad sin tener que abrir todos los PDF.
 
+## Mis páginas de Figma
+
+Estas son las páginas de mi archivo [Diseño Web Figma](https://www.figma.com/design/D8ncasyyJAUPQGbFzjPcPp/Dise%C3%B1o-Web-Figma):
+
+- [Diseño de la web: estructura de la página principal](https://www.figma.com/design/D8ncasyyJAUPQGbFzjPcPp/Dise%C3%B1o-Web-Figma?node-id=0-1)
+- [Guía de estilos: títulos y tipografía](https://www.figma.com/design/D8ncasyyJAUPQGbFzjPcPp/Dise%C3%B1o-Web-Figma?node-id=1-41)
+- [Componentes: botones y logotipo](https://www.figma.com/design/D8ncasyyJAUPQGbFzjPcPp/Dise%C3%B1o-Web-Figma?node-id=26-75)
+
+La página «Typography» aún no tiene contenido. La otra página del archivo, «Java · Guía de estudio», trata un tema distinto y no la incluyo en esta asignatura. Los enlaces no cambian los permisos de acceso del archivo en Figma.
+
 ## Material que tengo en el ZIP
 
 | Archivo | Qué contiene | Dónde consultarlo |
