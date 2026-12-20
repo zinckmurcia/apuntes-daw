@@ -18,7 +18,7 @@ Aquí voy reuniendo los apuntes, ejercicios y proyectos que he usado durante el 
 - [Desarrollo Web en Entorno Servidor](2-DAW/Desarrollo-Web-Servidor/): tarea propia de la unidad 1.
 - [Diseño de Interfaces Web](2-DAW/Diseno-Interfaces-Web/): guía propia de la práctica de Figma.
 - [Proyecto Intermodular](2-DAW/Proyecto-Intermodular/): presentación de Murciatur.
-- [Fundamentos de IA](2-DAW/Fundamentos-IA/): trabajo RA1, guía de examen y apuntes propios de IA generativa.
+- [Fundamentos de IA](2-DAW/Fundamentos-IA/): trabajos RA1, RA3 y RA4, guía de examen y apuntes propios de IA generativa.
 - [Despliegue de Aplicaciones Web](2-DAW/Despliegue-de-Aplicaciones-Web/): comparativa propia de costes de dominio, hosting y nube (octubre de 2026).
 
 ## Estado de la revisión

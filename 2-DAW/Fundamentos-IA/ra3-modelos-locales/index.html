@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Asistente IA local</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        max-width: 720px;
+        margin: 2rem auto;
+      }
+      textarea {
+        width: 100%;
+      }
+      #salida {
+        background: #f4f4f4;
+        padding: 1rem;
+        white-space: pre-wrap;
+        border-radius: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Asistente IA local (llama.cpp)</h1>
+    <textarea
+      id="prompt"
+      rows="4"
+      placeholder="Escribe tu pregunta para el modelo..."
+    ></textarea>
+    <button onclick="generar()">Generar</button>
+    <div id="salida">La respuesta aparecerá aquí...</div>
+    <script>
+      async function generar() {
+        const prompt = document.getElementById("prompt").value;
+        const salida = document.getElementById("salida");
+
+        salida.textContent = "Pensando...";
+
+        const respuesta = await fetch(
+          "http://127.0.0.1:8080/v1/chat/completions",
+          {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              messages: [
+                {
+                  role: "system",
+                  content:
+                    "Eres un asistente de programación conciso. Respondes en español.",
+                },
+                { role: "user", content: prompt },
+              ],
+              temperature: 0.4,
+              max_tokens: 300,
+            }),
+          },
+        );
+
+        const datos = await respuesta.json();
+        salida.textContent = datos.choices[0].message.content;
+      }
+    </script>
+  </body>
+</html>

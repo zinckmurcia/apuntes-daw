@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>Pruebas finales UT3</title>
+  </head>
+  <body>
+    <h1>Validación de las pruebas finales</h1>
+
+    <script>
+      "use strict";
+
+      {
+        function getSortedPairs(arr) {
+          const pares = arr.filter((num) => num % 2 === 0);
+          const sortedPairs = pares.sort((a, b) => a - b);
+          return sortedPairs;
+        }
+
+        console.log(
+          "0.5B, pasada 1:",
+          JSON.stringify(getSortedPairs([4, 2, 7, 1, 3, 8])),
+        );
+      }
+
+      {
+        function sortPares(arr) {
+          const pares = arr.filter((num) => num % 2 === 0);
+          pares.sort((a, b) => a - b);
+          return pares;
+        }
+
+        console.log(
+          "0.5B, pasada 2:",
+          JSON.stringify(sortPares([3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5])),
+        );
+      }
+
+      {
+        function sortPares(arr) {
+          return arr.filter((num) => num % 2 === 0).sort((a, b) => a - b);
+        }
+
+        console.log(
+          "0.5B, pasada 3:",
+          JSON.stringify(sortPares([3, 5, 2, 8, 1, 4, 7])),
+        );
+        console.log(
+          "0.5B, entrada común:",
+          JSON.stringify(sortPares([10, 2, -4, 3])),
+        );
+      }
+
+      {
+        function filtrarYOrdenarNumeros(numeros) {
+          const pares = numeros.filter((numero) => numero % 2 === 0);
+          const paresOrdenados = pares.sort((a, b) => a - b);
+          return paresOrdenados;
+        }
+
+        const numeros = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+        console.log(
+          "1.5B, pasada 1:",
+          JSON.stringify(filtrarYOrdenarNumeros(numeros)),
+        );
+      }
+
+      try {
+        let array = [5, 2, 8, 3, 1];
+        let resultado = ordenarPares(array);
+        console.log("1.5B, pasada 2:", JSON.stringify(resultado));
+      } catch (error) {
+        console.log("1.5B, pasada 2:", error.toString());
+      }
+
+      {
+        function ordenarPares(array) {
+          return array.filter((item) => item % 2 === 0).sort((a, b) => a - b);
+        }
+
+        let numeros = [5, 2, 8, 3, 1, 4, 7];
+        console.log("1.5B, pasada 3:", JSON.stringify(ordenarPares(numeros)));
+        console.log(
+          "1.5B, entrada común:",
+          JSON.stringify(ordenarPares([10, 2, -4, 3])),
+        );
+      }
+    </script>
+  </body>
+</html>
