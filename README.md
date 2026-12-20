@@ -14,12 +14,12 @@ Aquí voy reuniendo los apuntes, ejercicios y proyectos que he usado durante el 
 - [Sistemas Informáticos](1-DAW/Sistemas-Informaticos/): diez entregas, apuntes e infografías propias de las tres evaluaciones, con copias públicas revisadas.
 - [Sostenibilidad aplicada al sistema productivo](2-DAW/Sostenibilidad/): cinco unidades con entregas, resúmenes para examen, esquemas e infografías de una página.
 - [IPE II](2-DAW/IPE-II/): trabajos, resúmenes para examen de RA3 a RA5 y test de repaso.
-- [Desarrollo Web en Entorno Cliente](2-DAW/Desarrollo-Web-Cliente/): ejercicios propios de JavaScript y HTML.
-- [Desarrollo Web en Entorno Servidor](2-DAW/Desarrollo-Web-Servidor/): tarea propia de la unidad 1.
+- [Desarrollo Web en Entorno Cliente](2-DAW/Desarrollo-Web-Cliente/): ejercicios propios de JavaScript y HTML, con acceso directo a cada ejemplo y enlaces de estudio.
+- [Desarrollo Web en Entorno Servidor](2-DAW/Desarrollo-Web-Servidor/): tarea de la unidad 1, ejemplo de PHP y enlaces de repaso por unidad.
 - [Diseño de Interfaces Web](2-DAW/Diseno-Interfaces-Web/): guía propia de la práctica de Figma.
-- [Proyecto Intermodular](2-DAW/Proyecto-Intermodular/): presentación de Murciatur.
+- [Proyecto Intermodular](2-DAW/Proyecto-Intermodular/): propuesta de MURCIATUR organizada por idea, contenidos, funciones, diseño, plan y pruebas.
 - [Fundamentos de IA](2-DAW/Fundamentos-IA/): trabajos RA1, RA3 y RA4, guía de examen y apuntes propios de IA generativa.
-- [Despliegue de Aplicaciones Web](2-DAW/Despliegue-de-Aplicaciones-Web/): comparativa propia de costes de dominio, hosting y nube (octubre de 2026).
+- [Despliegue de Aplicaciones Web](2-DAW/Despliegue-de-Aplicaciones-Web/): comparativa de costes de dominio, hosting y nube, y enlaces de estudio.
 
 ## Estado de la revisión
 
