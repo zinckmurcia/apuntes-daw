@@ -6,6 +6,7 @@ Ejercicios que hice en 1.º de DAW, ordenados por bloques. Son ejemplos de clase
 
 - [Factura en HTML y CSS](01-HTML-CSS/factura/index.html), con [versión sin estilos](01-HTML-CSS/factura/indexsinestilos.html).
 - [Formulario de registro](01-HTML-CSS/formulario/index.html). Lo dejé como demostración: el botón no envía los datos. El original mandaba la información a un servidor de la asignatura, así que cambié esa parte antes de publicarlo.
+- [Descargar ocho ejercicios adicionales de HTML y CSS (ZIP)](01-HTML-CSS/ejercicios-html-css-ut02.zip): formato, estilos, películas, significado de etiquetas y otros ejemplos de la unidad 2.
 
 ## Segunda evaluación · XML y XSD
 
