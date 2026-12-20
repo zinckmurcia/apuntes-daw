@@ -39,7 +39,7 @@ root.iconbitmap("./iconos y logo/icono.ico")
 # Configurar el fondo de la ventana
 root.configure(bg="white")
 
-logo_path = "./iconos y logo/logo.jpg"
+logo_path = "./iconos y logo/logo.png"
 logo = Image.open(logo_path)
 logo = logo.resize((500, 100), Image.Resampling.LANCZOS)
 logo_img = ImageTk.PhotoImage(logo)

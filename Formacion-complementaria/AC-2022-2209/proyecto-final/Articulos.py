@@ -153,7 +153,7 @@ ventana.geometry("1000x800")
 ventana.configure(bg="white")
 ventana.iconbitmap("./iconos y logo/icono.ico")
 
-logo_path = "./iconos y logo/logo.jpg"
+logo_path = "./iconos y logo/logo.png"
 logo = Image.open(logo_path)
 logo = logo.resize((900, 100), Image.Resampling.LANCZOS)
 logo_img = ImageTk.PhotoImage(logo)

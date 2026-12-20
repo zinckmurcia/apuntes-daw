@@ -1,7 +1,11 @@
 *.db
+!Taller.db
+!Clientes.db
 *.sqlite*
 __pycache__/
 *.pyc
-vehiculos/
-articulos/
+vehiculos/*
+!vehiculos/.gitkeep
+articulos/*
+!articulos/.gitkeep
 contador_imagenes.txt
