@@ -4,7 +4,7 @@ Aquí voy reuniendo los apuntes, ejercicios y proyectos que he usado durante el 
 
 ## Material disponible
 
-- [Bases de Datos](1-DAW/Bases-de-Datos/): cinco temas con licencia CC BY-NC 4.0, identificados con su autor.
+- [Bases de Datos](1-DAW/Bases-de-Datos/): cinco temas con licencia CC BY-NC 4.0, identificados con su autor, y un ejercicio propio de DCL.
 - [Lenguajes de Marcas](1-DAW/Lenguajes-de-Marcas/): ejercicios propios de HTML, CSS, XML, XSD y XSLT.
 - [Entornos de Desarrollo](1-DAW/Entornos-de-Desarrollo/): ejercicios propios en Java.
 - [Programación](1-DAW/Programacion/): 130 archivos fuente propios de ejercicios en Java.

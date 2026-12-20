@@ -1,6 +1,6 @@
 # Bases de Datos
 
-Material de estudio de 1.º de DAW. Empiezo por los temas cuya licencia permite compartir una copia. Iré añadiendo mis ejercicios de modelos, normalización, SQL y MongoDB después de revisarlos.
+Material de estudio de 1.º de DAW. Incluyo temas cuya licencia permite compartir una copia y un ejercicio propio revisado. Los demás ejercicios se incorporarán según los vaya comprobando.
 
 ## Temas
 
@@ -9,6 +9,10 @@ Material de estudio de 1.º de DAW. Empiezo por los temas cuya licencia permite 
 - [PL/pgSQL](Tema%208-%20PLpgSQL.pdf)
 - [Edición de datos](Tema7_BD_EDICIONDEDATOS_NUEVO.pdf)
 - [MongoDB](tema9_mongodb.pdf)
+
+## Ejercicio propio
+
+- [Permisos y roles con PostgreSQL (DCL)](ejercicio-dcl-publico.sql). Versión pública sin las contraseñas de ejemplo: los roles se crean sin clave y necesitan configuración local antes de usarlos.
 
 ## Autoría y licencia
 
