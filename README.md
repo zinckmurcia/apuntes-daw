@@ -1,6 +1,6 @@
 # Apuntes de DAW
 
-Aquí voy reuniendo los apuntes, ejercicios y proyectos que he usado durante el Grado Superior de Desarrollo de Aplicaciones Web. Los estoy ordenando por asignatura para encontrarlos sin tener que abrir carpetas al azar.
+Aquí voy reuniendo los apuntes, ejercicios y proyectos que he usado durante el Grado Superior de Desarrollo de Aplicaciones Web. Los estoy ordenando por asignatura para encontrarlos sin tener que abrir carpetas al azar. Los trabajos de otros cursos están en una sección aparte.
 
 ## Material disponible
 
@@ -20,6 +20,10 @@ Aquí voy reuniendo los apuntes, ejercicios y proyectos que he usado durante el 
 - [Proyecto Intermodular](2-DAW/Proyecto-Intermodular/): propuesta de MURCIATUR organizada por idea, contenidos, funciones, diseño, plan y pruebas.
 - [Fundamentos de IA](2-DAW/Fundamentos-IA/): trabajos RA1, RA3 y RA4, guía de examen y apuntes propios de IA generativa.
 - [Despliegue de Aplicaciones Web](2-DAW/Despliegue-de-Aplicaciones-Web/): comparativa de costes de dominio, hosting y nube, y enlaces de estudio.
+
+## Formación complementaria
+
+- [AC-2022-2209 · Programación de Sistemas Informáticos](Formacion-complementaria/AC-2022-2209/): ejercicios de Python y proyecto final de gestión de taller, revisados para publicación.
 
 ## Estado de la revisión
 

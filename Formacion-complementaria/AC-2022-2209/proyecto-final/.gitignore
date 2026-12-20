@@ -1,0 +1,7 @@
+*.db
+*.sqlite*
+__pycache__/
+*.pyc
+vehiculos/
+articulos/
+contador_imagenes.txt
