@@ -10,7 +10,8 @@ He revisado los ZIP de las asignaturas para separar los apuntes oficiales de mis
 | IPE I | IPEI01, IPEI03, IPEI04, IPEI05 e IPEI06 | IPEI02 |
 | Inglés | IPGS_03 e IPGS_04 | No aparecen IPGS_01 ni IPGS_02; falta comprobar si son parte del temario de este curso |
 | Digitalización | DASP01 | No aparecen otros DASP en el ZIP; sí hay materiales del profesor para las demás unidades |
-| Otras asignaturas | No he identificado PDF de esta serie oficial en los ZIP revisados | Depende del material usado en cada clase |
+| Diseño de Interfaces Web | DIW01 (planificación de interfaces gráficas) y DIW02 (accesibilidad en la web) | No aparecen más unidades DIW en el ZIP recibido; no afirmo que no existan otras unidades del módulo |
+| Otras asignaturas | No he identificado más PDF de esta serie oficial en los ZIP revisados | Depende del material usado en cada clase |
 
 Esta tabla refleja **los ZIP que tengo**, no asegura que una unidad ausente sea obligatoria o que el Ministerio la haya publicado. Algunas asignaturas usan materiales del profesor o de otras fuentes.
 
